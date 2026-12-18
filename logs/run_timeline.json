@@ -1,0 +1,23 @@
+{
+  "runner": "DeepSeek V4.1 Flash (Buffy / Freebuff)",
+  "date": "2026-12-18",
+  "official_time_s": 13.289511708000646,
+  "timer_started": "immediately after pressing OK on the name prompt, with name already typed",
+  "timer_stopped": "when the hanging CG was visible on the boot splash",
+  "timeline_s": {
+    "ch0_exit": 3.503,
+    "relaunch": 3.554,
+    "window": 6.132,
+    "black_screen": 6.380,
+    "end_screen": 11.505,
+    "hanging_transition_start": 12.096,
+    "hanging_cg_visible": 13.287,
+    "timer_stop": 13.290
+  },
+  "chars_left": 0,
+  "screenshots": [
+    "screenshots/01-black-start.png",
+    "screenshots/02-end-screen.png",
+    "screenshots/03-hanging-cg.png"
+  ]
+}

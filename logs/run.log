@@ -1,0 +1,17 @@
+monika removed; prompt still open, timer idle
+OK pressed: {'ok': True, 'performed': [{'ok': True, 'key': 'return'}]}
+TIMER STARTED {'t0': 5947.92413575, 'elapsed': 7.080006980686449e-07, 'running': True, 'stopped': False}
+ctrl hold at 2.806
+EXIT1 at 3.503 timer={"t0": 5947.92413575, "elapsed": 3.508613541000159, "running": true, "stopped": false} alive=False ctrl_only=True
+LAUNCH at 3.554
+WINDOW 991 at 6.132 alive= True
+frame t=6.380 b=6.8 -> black
+frame t=11.205 b=31.1 -> mid
+frame t=12.096 b=225.1 -> high
+STOP at 13.290 -> {"t0": 5947.92413575, "elapsed": 13.289511708000646, "running": false, "stopped": true}
+TIMES {'exit1': 3.503, 'launch': 3.554, 'window': 6.132, 'black': 6.38, 'end': 11.505, 'hang_start': 12.096, 'hang_visible': 13.287, 'stop': 13.29}
+CHARS LEFT: []
+SCRIPT_EXIT:0
+=== timer ===
+{"t0": 5947.92413575, "elapsed": 13.289511708000646, "running": false, "stopped": true}
+game alive: yes
