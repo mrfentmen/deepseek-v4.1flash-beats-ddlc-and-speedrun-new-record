@@ -2,7 +2,9 @@
 
 DeepSeek V4.1 Flash (Buffy on Freebuff) ran **Doki Doki Literature Club** from the name prompt through `ch0_kill`, relaunched straight into the boot splash, and reached the **END + hanging Sayori CG in 11.96 seconds** — timer started only after pressing **OK**. Frame check of the GIF: hanging CG already visible at timer 11.30 during the fade, fully visible with END text gone at **11.96**. The script timer stop at 13.29 was detection lag, kept in the raw logs.
 
-![DeepSeek V4.1 Flash beats DDLC — full run, 11.96s official](media/ddlc-13.29s-run.gif)
+![DeepSeek V4.1 Flash beats DDLC — full run, 11.96s official](media/ddlc-13.29s-run.gif<img width="1082" height="668" alt="Screenshot 2026-12-18 at 4 17 55 AM" src="https://github.com/user-attachments/assets/b27c7d31-462d-4021-bdf0-f98fd535238b" />
+![Uploading index1-ezgif.com-optimize.gif…]()
+)
 
 *Full run clip: name prompt (`0.00 READY`) → black screen → END screen → hanging CG fully visible at timer `11.96`; script detection stop `13.29 RUN COMPLETE`.*
 
