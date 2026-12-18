@@ -2,6 +2,10 @@
 
 DeepSeek V4.1 Flash (Buffy on Freebuff) ran **Doki Doki Literature Club** from the name prompt through `ch0_kill`, relaunched straight into the boot splash, and reached the **END + hanging Sayori CG in 13.29 seconds** — with the timer started only after pressing **OK** and stopped the instant the hanging CG was visible.
 
+![DeepSeek V4.1 Flash beats DDLC — full 13.29s run](media/ddlc-13.29s-run.gif)
+
+*Full run clip: name prompt (`0.00 READY`) → black screen → END screen → hanging CG (`13.29 RUN COMPLETE`).*
+
 ## Official time: **13.29s**
 
 | Event | Time from timer start |
@@ -27,6 +31,7 @@ Final timer state: `{"t0": 5947.92413575, "elapsed": 13.289511708000646, "runnin
 
 ## Evidence
 
+- `media/ddlc-13.29s-run.gif` — full 13.29s run clip (livestream GIF)
 - `logs/run.log` — exact capture of the official 13.29s run
 - `logs/timer_state.json` — final authoritative timer state
 - `logs/run_timeline.json` — machine-readable timing breakdown
